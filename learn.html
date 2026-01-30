@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhargav Yeduri | Portfolio</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- AOS Animation -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h2 class="logo">Bhargav</h2>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <h1 data-aos="fade-down">
+      Hi, I'm <span class="typing"></span>
+    </h1>
+    <p data-aos="fade-up" data-aos-delay="200">
+      B.Tech CSE (Applied AI) | Python & Web Developer
+    </p>
+    <a href="#projects" class="btn" data-aos="zoom-in" data-aos-delay="400">
+      View My Work
+    </a>
+  </header>
+
+  <!-- About -->
+  <section id="about" data-aos="fade-up">
+    <h2>About Me</h2>
+    <p>
+      I am a first-year B.Tech Computer Science (Applied AI) student at
+      Takshashila University. I enjoy building websites, writing Python programs,
+      and learning through hands-on projects.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills" data-aos="fade-up">
+    <h2>Skills</h2>
+    <div class="skill-box">
+      <div><i class="fab fa-python"></i><span>Python</span></div>
+      <div><i class="fab fa-html5"></i><span>HTML</span></div>
+      <div><i class="fab fa-css3-alt"></i><span>CSS</span></div>
+      <div><i class="fas fa-code"></i><span>Programming Basics</span></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" data-aos="fade-up">
+    <h2>Projects</h2>
+
+    <div class="project-card" data-aos="zoom-in">
+      <h3>Personal Portfolio Website</h3>
+      <p>Responsive portfolio built using HTML, CSS and animations.</p>
+    </div>
+
+    <div class="project-card" data-aos="zoom-in" data-aos-delay="150">
+      <h3>Python Mini Project</h3>
+      <p>Python program using loops, functions and conditionals.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact" data-aos="fade-up">
+    <h2>Contact Me</h2>
+
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button class="btn">Send Message</button>
+    </form>
+
+    <div class="social-links">
+      <a href="mailto:yeduribhargav555@gmail.com"><i class="fas fa-envelope"></i></a>
+      <a href="https://linkedin.com/in/bhargav-yeduri" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-whatsapp"></i></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Bhargav Yeduri | All Rights Reserved</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="main.js"></script>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 900,
+      once: true
+    });
+  </script>
+
+</body>
+</html>
